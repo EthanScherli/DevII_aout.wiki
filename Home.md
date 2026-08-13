@@ -61,7 +61,7 @@ La version de base du jeu d'aventure est jouable de bout en bout dans le termina
 #### 3.4 Interface console
 **(+++) Programme Python interactif avec interface en ligne de commande claire et documentée.**
 Boucle de jeu robuste gérant les commandes écrites par le joueur.
-* [Voir `main.py`](https://github.com/EthanScherli/MiamCorp/blob/main/main.py)
+* [Voir `main.py`](https://github.com/EthanScherli/DevII_aout/blob/main/main.py)
 
 #### 3.5 Cohérence
 **(+) Le code correspond aux diagrammes de classes.**
@@ -69,7 +69,7 @@ Boucle de jeu robuste gérant les commandes écrites par le joueur.
 #### 3.6 Interface GUI
 **(+++) Programme Python interactif avec interface graphique claire et ergonomique.**
 Création d'une interface rétro (texte vert sur fond noir) via Tkinter avec un historique défilant et une barre de saisie.
-* [Voir `interface.py`](https://github.com/EthanScherli/MiamCorp/blob/main/interface.py)
+* [Voir `interface.py`](https://github.com/EthanScherli/DevII_aout/blob/main/interface.py)
 
 #### 3.7 Fichiers / Avancé
 **(++) Manipulation de fichiers et fonctionnalités avancées.**
