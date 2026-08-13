@@ -1,4 +1,4 @@
-# Cahier des Charges Fonctionnel : Moteur de Jeu d'Aventure Textuel
+# Cahier des Charges : Jeu d'Aventure Textuel
 
 ## 1. Présentation du Projet
 **Contexte :**
