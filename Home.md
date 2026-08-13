@@ -86,7 +86,7 @@ Création d'une interface rétro (texte vert sur fond noir) via Tkinter avec un 
 #### 4.1 Testing
 **(++) Tests réalisés, politique de tests et code coverage.**
 Mise en place de tests automatisés via `unittest` pour garantir la robustesse des déplacements, de la mémoire du monde et de la gestion de l'inventaire.
-* [Voir `test_jeu.py`](https://github.com/EthanScherli/MiamCorp/blob/main/test_jeu.py)
+* [Voir `test_jeu.py`](https://github.com/EthanScherli/DevII_aout/blob/main/test_jeu.py)
 
 ### 5. Comprendre et participer à l’organisation d’un projet informatique
 
