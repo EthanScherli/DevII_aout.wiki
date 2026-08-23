@@ -12,17 +12,17 @@ Scherlippens Ethan
 
 ### 1. Séance 1 — Cahier des charges
 
-Kylian et moi avons effectué une relecture du cahier des charges pour qu'il soit à jour et factuel. Nous avons rédigé entièrement aussi les contraites et le prototype
+J'ai rédigé les sections concernant les demandes du client pour être de ne pas sortir de sa vision du programme ainsi que les spécifications et la partie sur les échéances
 
 ---
 
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
 
 ### 2. Séance 1 — Diagramme UML
-<img width="1135" height="748" alt="image" src="https://github.com/user-attachments/assets/559f9e25-53f5-4e8a-a955-8158a235b9e8" />
+<img width="1186" height="785" alt="image" src="https://github.com/user-attachments/assets/c0cf4a87-3421-418f-b090-4c139718e786" />
 
 
-J'ai participé a la création de la classe UtilisateurTest Pour vérifier le bon fonctionnement du programme
+J'ai participé a la création des différentes classes ainsi qu'a la vérification de leur bon fonctionnement.
 ---
 
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
@@ -30,12 +30,12 @@ J'ai participé a la création de la classe UtilisateurTest Pour vérifier le bo
 ### 3. Séance 1 — Base OO
 *Principes orienté-objet : définir, instancier et utiliser.*
 
-definition et instanciation ligne 6  
-(https://github.com/EthanScherli/MiamCorp/commit/85dc6c7fc2df95ebe19a4d4a2337496762b155f2)
+définition et instanciation ligne 14  
+(https://github.com/EthanScherli/DevII_aout/commit/72c6b173a9fc39402155f3f806341fda67ede4be)
 
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
-(https://github.com/EthanScherli/MiamCorp/commit/cbd36011faa56a0807fa674c5c2597b95cc07c93)
+(https://github.com/EthanScherli/DevII_aout/commit/df82b77d266a732a7e4b3bba2d2db16e4f397a7f)
 
 ### 5. Séance 2 — Containers
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
@@ -63,8 +63,7 @@ Elle est levée dans les setters de la classe Utilisateur lorsque les informatio
 ### 8. Séance 3 — Spécifications et tests unitaires
 *Deux spécifications bien rédigées.*  
 *Deux tests unitaires pertinents.*  
-(https://github.com/EthanScherli/MiamCorp/commit/0a4c01b0d20ecc7410069ffdf41801a072d5ab66)
-(https://github.com/EthanScherli/MiamCorp/commit/d35024915a4fbf829fa9c57ed7a6f0218a50bd3e)
+https://github.com/EthanScherli/DevII_aout/commit/9e89ef9cf2cd913fb7d7c9b66011fbdd63c1bda4
 
 - Tests unitaires et PRE-POST
 - Tableau jeu de tests
