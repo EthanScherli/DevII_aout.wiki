@@ -39,22 +39,19 @@ définition et instanciation ligne 14
 
 ### 5. Séance 2 — Containers
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
-(https://github.com/EthanScherli/MiamCorp/commit/b0eefc9fb55183b99a58a4eae0e32b87719767a1)
+(https://github.com/EthanScherli/DevII_aout/commit/72c6b173a9fc39402155f3f806341fda67ede4be) ligne 20
 
 ### 6. Séance 2 — Exception
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
-(https://github.com/EthanScherli/MiamCorp/commit/82827dc47959128974caa32443a0ec8298e5bc25)
-
-Elle est levée dans les setters de la classe Utilisateur lorsque les informations sont invalides (nom vide, prénom vide, email incorrect, rôle invalide ou mot de passe vide).
+(https://github.com/EthanScherli/DevII_aout/commit/926f46539e29ac8d2b181d1f2cd516217c467e8a)
+Utilisation dans moteur.py à la ligne 68.
 
 ### 7. Séance 2 — Avancé  
 - *filtres et maps*  
 - *fonctions lambda*   
 - *décorateurs*  
-(https://github.com/EthanScherli/MiamCorp/commit/c9431acb58b46ef02245eb83ebe2364980c81cba)
-(https://github.com/EthanScherli/MiamCorp/commit/cbd36011faa56a0807fa674c5c2597b95cc07c93)
-- Ajout d'un test qui utilise une fonction lambda, map et list (Ligne 78)
-- Décorateurs (Ligne 12)
+(https://github.com/EthanScherli/DevII_aout/commit/72c6b173a9fc39402155f3f806341fda67ede4be) list,filter et lambda ligne 21
+(https://github.com/EthanScherli/DevII_aout/commit/20716de6fe7080c8940ad6d2317984ad0cda3e37)
 
 ---
 
@@ -66,7 +63,6 @@ Elle est levée dans les setters de la classe Utilisateur lorsque les informatio
 https://github.com/EthanScherli/DevII_aout/commit/9e89ef9cf2cd913fb7d7c9b66011fbdd63c1bda4
 
 - Tests unitaires et PRE-POST
-- Tableau jeu de tests
 ---
 
 ## Comprendre et participer à l’organisation d’un projet informatique
