@@ -68,11 +68,10 @@ https://github.com/EthanScherli/DevII_aout/commit/9e89ef9cf2cd913fb7d7c9b66011fb
 ## Comprendre et participer à l’organisation d’un projet informatique
 
 ### 9. Séance 3 — Participation
-Dans ce projet, j’ai rédigé des tests unitaires complets avec pytest et mock pour valider les fonctionnalités critiques et assurer la robustesse du code. Sur le plan organisationnel, j’ai structuré les fichiers du projet de manière cohérente, documenté les méthodes avec des docstrings et créé des tableaux de jeux de tests PRE/POST pour faciliter la traçabilité. Enfin, j’ai intégré des améliorations fonctionnelles comme le choix du rôle via liste déroulante, le message de bienvenue personnalisé et la gestion d’exceptions spécifiques pour sécuriser les entrées utilisateurs.
+Dans ce projet j'ai participé a la création et réalisation des différentes classes surtout sur la partie moteur du jeu pour ne pas créer trop de conflits si on devait travailler sur les mêmes parties du projet en même temps ce qui a permis une bonne organisation de groupe et nous a permis de travailler simplement et rapidement en prenant toujours attention a communiquer entre nous pour aider et vérifier si l'autre avait des difficultés quelconques
 ### 10. Séance 3 — Git
 *Expliquer votre usage de Git :*  
 - A chaque fois explication de ce qui a été changé ou créé
-- 14 
 
 
-*Dernière mise à jour : [21/12/2025]*
+*Dernière mise à jour : [23/08/2026]*
