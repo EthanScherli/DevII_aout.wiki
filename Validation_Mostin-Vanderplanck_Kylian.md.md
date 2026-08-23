@@ -101,5 +101,5 @@ Pour séparer mon travail de celui de mon collègue, j'ai rédigé deux tests ci
 
 ---
 
-*Dernière mise à jour : 20 Août 2026*
-*Nomnbre de commits : 6*
+*Dernière mise à jour : 23 Août 2026*
+*Nomnbre de commits : 8*
