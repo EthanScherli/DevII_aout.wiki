@@ -45,8 +45,8 @@ Utilisation de dictionnaires (`self.sorties = {}`, `self.descriptions_alternativ
 
 ### 6. Séance 2 — Exception
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
-Définition de `ActionInvalideError(Exception)`. Elle est levée dans le moteur du jeu quand une action est illogique et attrapée proprement dans la boucle principale.
-→ [Lien GitHub (monde.py - Exception)](https://github.com/EthanScherli/DevII_aout/commit/926f46539e29ac8d2b181d1f2cd516217c467e8a)
+Définition de `AccesRefuseError(Exception)`. Elle est levée dans le moteur du jeu quand on essaie de traverser la porte quand on n'a pas la `Clé étrange`.
+→ [Lien GitHub (monde.py - Exception d'accès)](https://github.com/EthanScherli/DevII_aout/commit/5868487074082f19d3220559d91571a1181bbd33)
 
 ### 7. Séance 2 — Avancé
 *Utilisation d’au moins trois fonctionnalités avancées.*  
@@ -102,4 +102,4 @@ Pour séparer mon travail de celui de mon collègue, j'ai rédigé deux tests ci
 ---
 
 *Dernière mise à jour : 23 Août 2026*
-*Nomnbre de commits : 10*
+*Nomnbre de commits : 11*
